@@ -1,0 +1,1 @@
+PASS — permissions_demo.sh completed with exit code 0. Observed modes included 640 (-rw-r-----), 600 (-rw-------), umask 022 file (-rw-r--r--), and umask 077 file (-rw-------). The test environment ran as root, so chown succeeded. backup.sh first run copied two .txt files; second run skipped both existing files and copied zero.
